@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella vista</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+</head>
+<body>
+    <header class="header ">
+        <section class="nav-container container">
+            <div class="navbar">
+                <div class="nav-logo">
+                    <h1 class="nav-logo-Text">Bella vista</h1>
+                    <span class="nav-logo-timeline">Authentic Itallian Cuisine</span>
+                </div>
+                <ul class="navbar-menu">
+                    <li><a href="" class="nav-link">Home</a></li>
+                    <li><a href="" class="nav-link">Menu</a></li>
+                    <li><a href="" class="nav-link">About</a></li>
+                    <li><a href="" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="menu-icon">
+                    <span>&#9776;</span>
+                </div>
+            </div>
+        </section>
+    </header>
+
+    <main>
+        <section class="hero-srction container">
+            <div class="hero-contant">
+                <h2 class="hero-heading">Wellcome to Bella vista</h2>
+                <p class="hero-desc">Experience the authentic tast of italy in the heart of the City.</p>
+                <div class="hero-buttons">
+                    <button class="hero-left-btn">View menu</button>
+                    <button class="hero-right-btn">Make reservation</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="menu container">
+        <div class="menu-container">
+                <h1 class="menu-title">Our Menu</h1>
+                <p class="menu-subtitle">Discover our carefully crafted dished!</p>
+
+            <div class="menu-catargaris">
+                <div class="menu-catgary">
+                    <h3 class="menu-catgary-heading">Appetizers</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h3>Bruschetta Italiana</h3>
+                                <p>Fresh tomatoes, basil, and mozzarella on toasted bread.</p>
+                            </div>
+                            <span class="menu-item-price">$20</span>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h3>Antipasto Platter</h3>
+                                <p>Selection of cured meats, cheeses and marinated vegetables.</p>
+                            </div>
+                            <span class="menu-item-price">$18</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about container">
+        <div class="about-contant">
+            <h1>About Bella Vista</h1>
+            <div class="about-box">
+                <div class="about-left-box">
+                    <h2>Our Story</h2>
+                    <p class="about-left-p1">
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quibusdam animi ipsum odit voluptas rerum, repellat reprehenderit. Amet numquam reprehenderit eveniet.
+                    </p>
+                    <p class="about-left-p2">
+                        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aspernatur, quasi.
+                    </p>
+                </div>
+                <div class="about-right-box">
+                    <img src="./images/premium_photo-1663932464937-e677ddfc1d55.avif" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact container">
+        <div class="contact-container">
+            <h1>Contact Us</h1>
+            <div class="contact-contant">
+                <div class="contact-left-part">
+                    <h3>Get in Touch</h3>
+                    <div class="contact-left-contant">
+                        <div class="contant-left-info">
+                            <strong>Address:</strong>
+                            <p>123 Italian Street, City Center, NY 10001</p>
+                        </div>
+
+                        <div class="contant-left-info">
+                            <strong>Phone:</strong>
+                            <p>(555 123-4567)</p>
+                        </div>
+
+                        <div class="contant-left-info">
+                            <strong>Email:</strong>
+                            <p>info@bellavista.com</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-right-part">
+                    <h3>
+                        Make a Reservation
+                    </h3>
+                <form action="">
+                    <div class="form-group">
+                        <label for="name">Full Name:</label>
+                        <input type="text" class="name" type="name"  required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" class="email" type="email"  required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="number">Phone:</label>
+                        <input type="number" class="number" type="number"  required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date">Date:</label>
+                        <input type="date" class="date" type="date"  required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="time">Time:</label>
+                        <select name="time" id="time">
+                            <option value="">--Select--</option>
+                            <option value="18:00">18:00</option>
+                            <option value="19:00">19:00</option>
+                            <option value="20:00">20:00</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guests">Number of Guests</label>
+                        <select name="guests" id="guests">
+                            <option value="">--Select--</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="massage">Massage:</label>
+                        <textarea name="massage" id="massage" rows="4"></textarea>
+                    </div>
+
+                    <button class="contact-btn">Submit Reservation</button>
+                </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="footer container">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-grid">
+                    <!-------Box1------>
+                    <div class="footer-grid-colums1">
+                        <h2>Bella Vista</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda, ratione!</p>
+                    </div>
+                    <!-------Box2------>
+                    <div class="footer-grid-colums2">
+                        <h2>Quick Links</h2>
+                        <p>Home</p>
+                        <p>Menu</p>
+                        <p>About</p>
+                        <p>Contact</p>
+                    </div>
+                    <!-------Box3------>
+                    <div class="footer-grid-colums3">
+                        <h2>Opening Hours</h2>
+                        <p>Monday - Thursday: 11:00 AM - 10:00 PM</p>
+                        <p>Friday - Saturday: 11:00 AM - 11:00 PM</p>
+                        <p>Sunday 12:00 AM - 11:00 PM</p>
+                    </div>
+                    <!-------Box4------>
+                    <div class="footer-grid-colums4">
+                        <h2>Follow Us</h2>
+                        <div>
+                            <button class="social-icon">Facebook</button>
+                            <button class="social-icon">Instagram</button>
+                            <button class="social-icon">Twitter</button>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy;2025 Bella Vista Restaurant. All Right Reserved.</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
